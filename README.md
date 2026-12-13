@@ -23,16 +23,23 @@ Sarcasm is hard for NLP systems because the intended meaning often depends on th
 **Aim:** To develop and evaluate transformer-based models for detecting graded sarcasm using conversational context, comparing context-aware against context-free classification approaches. 
 
 **Objectives**
+
 •	To critically review existing research on sarcasm detection, comparing context-free and context-aware approaches in natural language processing. 
+
 •	To preprocess and prepare the Multi-Sarcasm dataset's conversational parent-reply pairs, addressing class imbalance across graded sarcasm annotation levels. 
+
 •	To develop and compare transformer-based models (BERT, RoBERTa) using context-free versus context-aware input representations for sarcasm classification. 
+
 •	To evaluate and compare model performance across graded and binary sarcasm classification tasks, identifying the contribution of conversational context. 
+
 •	To analyse linguistic and contextual features that most influence model predictions, using attention visualisation or SHAP explainability techniques. 
 
 
 **Research questions**
 1.	Does incorporating conversational context (parent comment plus reply) improve transformer-based sarcasm detection accuracy compared to context-free classification approaches? 
+
 2.	How well do transformer models perform across different graded sarcasm intensity levels compared to traditional binary sarcasm classification? 
+
 3.	Which linguistic and contextual features do explainability techniques identify as most influential in detecting graded, context-dependent sarcasm? 
 
 
